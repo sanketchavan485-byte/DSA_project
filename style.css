@@ -1,0 +1,110 @@
+/* --- General Styles --- */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #1e293b;
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+h1 {
+  margin: 0;
+  color: #38bdf8;
+}
+
+/* --- Controls --- */
+.controls {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+input {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  width: 130px;
+}
+
+button {
+  padding: 8px 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* --- Visualization Area --- */
+.visual-area {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  flex-wrap: wrap;
+}
+
+.node {
+  position: relative;
+  background: #38bdf8;
+  color: black;
+  padding: 15px 25px;
+  border-radius: 8px;
+  margin: 10px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.arrow {
+  width: 50px;
+  height: 2px;
+  background: #38bdf8;
+  margin-left: 10px;
+  position: relative;
+}
+
+.arrow::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: -5px;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+  border-left: 10px solid #38bdf8;
+}
+
+.empty-text {
+  color: #94a3b8;
+  font-style: italic;
+}
+
+/* --- Footer --- */
+footer {
+  position: absolute;
+  bottom: 10px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #64748b;
+}
